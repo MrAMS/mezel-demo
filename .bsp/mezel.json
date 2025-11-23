@@ -1,0 +1,3 @@
+{"argv":[
+"bazel", "run", "@mezel//rules:mezel_jar", "--"
+],"bspVersion":"2.1.0","languages":["scala"],"name":"Mezel","version":"1.0.0"}
